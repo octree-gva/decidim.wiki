@@ -1,1 +1,0 @@
-This page explains how to fix bugs and propose new features in Decidim. We will describe the docker setup for development, and the development process in this wiki. 
