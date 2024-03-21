@@ -4,7 +4,13 @@ We describe here the Octree process for proposing changes to the Decidim Product
 ## Bug
 
 ### Triage
-We handle bug resolution in a group to organize release sprints for fixes. To report a bug in Decidim, go through the email support@octree.ch. This bug will then be registered as a problem and dispatched to one of the following:
+We handle bug resolution in a group to organize release sprints for fixes, **every quarter**:
+
+- end of march
+- end of july
+- end of november
+
+To report a bug in Decidim, go through the email support@octree.ch. This bug will then be registered as a problem and dispatched to one of the following:
 
 - Voca PO if it's related to the Voca product
 - Decidim Module Developer, if it's related to a module
